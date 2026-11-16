@@ -300,11 +300,7 @@ KINESIS.plans = [
     items: ['Shadow rounds with punch count, type and speed', 'Session summaries', 'Speed, reaction and output tests', 'The first Learn unit', '30 days of history', 'One Pads round a day']
   },
   {
-    name: 'Train', price: 99, per: '/ month', note: 'or ₹999 a year',
-    items: ['Everything in Free', 'Unlimited Pads', 'Training programs', 'Every Learn lesson', 'Unlimited history', 'Leaderboards']
-  },
-  {
     name: 'Coach', price: 199, per: '/ month', note: 'or ₹1,799 a year · first 3 months free with every product', featured: true,
-    items: ['Everything in Train', 'Training plans made from your data', 'A debrief after every session', 'Chat with the AI coach about your training']
+    items: ['Everything in Free', 'Unlimited Pads', 'Training programs', 'Every Learn lesson', 'Unlimited history', 'Leaderboards', 'Training plans made from your data', 'A debrief after every session', 'Chat with the AI coach about your training']
   }
 ];
