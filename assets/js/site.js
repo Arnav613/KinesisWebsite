@@ -11,7 +11,6 @@
           '<a href="index.html"' + (page === 'home' ? ' aria-current="page"' : '') + '>Home</a>' +
           '<a href="shop.html"' + (page === 'shop' ? ' aria-current="page"' : '') + '>Shop</a>' +
           '<a href="app.html"' + (page === 'app' ? ' aria-current="page"' : '') + '>App</a>' +
-          '<a href="about.html"' + (page === 'about' ? ' aria-current="page"' : '') + '>About</a>' +
         '</nav>' +
         '<a class="wordmark" href="index.html" aria-label="Kinesis home">KINESIS</a>' +
         '<div class="avatar" title="Signed in as Arnav" aria-label="Signed in as Arnav">A</div>' +
@@ -39,7 +38,6 @@
             '<li><a href="index.html">Home</a></li>' +
             '<li><a href="shop.html">Shop</a></li>' +
             '<li><a href="app.html">App</a></li>' +
-            '<li><a href="about.html">About</a></li>' +
           '</ul></div>' +
           '<div class="footer-col"><h4>Contact</h4><ul>' +
             '<li><a href="#" class="ph-text">email@placeholder</a></li>' +
